@@ -1,68 +1,68 @@
+<!--
+This is an excerpt of the html code from the [main.cpp](src/main.cpp) file.
+Use this if you want to change stuff for the website, then it be put into the main.cpp.
+--!>
+
 <!DOCTYPE html>
 <html lang ="en">
-<!-- 
-  This is the .html for the frontend to the code.
-  Note that it may not be up to date.
--->
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ESP32 Weather Station</title>
 
+  <style>
+    body {
+        background-color: #ffffff ;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding-bottom: 60px;
+    }
 
-<style>
-body {
-    background-color: #ffffff ;
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
-    padding-bottom: 60px;
-}
+    h1 {
+        text-align: center;
+    }
 
-h1 {
-    text-align: center;
-}
+    .subtitle {
+        text-align: center;
+    }
 
-.subtitle {
-    text-align: center;
-}
+    .footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        text-align: center;
+    }
 
-.footer {
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    text-align: center;
-}
+    table {
+        width: 80%;
+        border-collapse:separate;
+        border: 1px solid black;
+        border-spacing: 0;
+        border-radius: 15px;
+        overflow: hidden;
+        margin: 0 auto;
+    }
 
+    th {
+        background-color: rgb(5, 203, 5);
+    }
+    th , td {
+        padding: 10px;
+        text-align: center;
+        border-right: 1px solid black;
+        border-bottom: 1px solid black;
+    }
 
-table {
-    width: 80%;
-    border-collapse:separate;
-    border: 1px solid black;
-    border-spacing: 0;
-    border-radius: 15px;
-    overflow: hidden;
-    margin: 0 auto;
-}
+    th:last-child, td:last-child {
+        border-right: none;
+    }
 
-th {
-    background-color: rgb(5, 203, 5);
-}
-th , td {
-    padding: 10px;
-    text-align: center;
-    border-right: 1px solid black;
-    border-bottom: 1px solid black;
-}
+    tr:last-child td {
+        border-bottom: none;
+    }
 
-th:last-child, td:last-child {
-    border-right: none;
-}
-
-tr:last-child td {
-    border-bottom: none;
-}
-
-</style>
+  </style>
 
 </head>
 
@@ -71,13 +71,13 @@ tr:last-child td {
   <div class="container">
     
     <h1>ESP32 Weather Station</h1>
-    <p class = "subtitle">Live Monitoring with ESP32 Micro controller</p>
+    <p class = "subtitle">Live Monitoring With ESP32 Micro controller</p>
 
     <table>
         <tr>
-            <th id = "Temperature Header">🌡️ Temperature</th>
-            <th id = "Humidity Header">💦 Humidity</th>
-            <th id = "Heat Index Header">🔥 Heat Index</th>
+            <th>🌡️ Temperature</th>
+            <th>💦 Humidity</th>
+            <th>🔥 Heat Index</th>
         </tr>
         <tr>
               <td id="temperature">-- °C</td>
